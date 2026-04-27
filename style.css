@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(178, 243, 243);
+   
+}
+.first-field{
+    border: rgb(255, 5, 5) groove ;
+    width: 500px;
+    margin: 0 50px 30px 250px;
+    text-align: center;
+
+}
+.second-field{
+    border: rgb(38, 255, 0) ridge ;
+    width: 500px;
+    margin: 0 50px 30px 250px;
+     text-align: center;
+}
+#first{
+  margin: 0 30px 10px 30px;
+}
+#second{
+margin: 0 0 10px 60px;
+}
